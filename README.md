@@ -7,6 +7,7 @@ A full-stack Expense Tracker web app. Users can record daily expenses with a cat
 - N. Sharanya
 - MD. Soha
 - B. Anjusri
+- V.LaxmiPriya
 
 ## Tech Stack
 | Layer | Technology |
